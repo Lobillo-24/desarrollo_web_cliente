@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T4_R5_ej03</title>
+</head>
+<body>
+
+<h1>Ejercicio 3: cookie que se borra al cerrar el navegador</h1>
+
+<p>
+    Para que una cookie se borre sola al cerrar el navegador hay que crearla
+    <strong>sin <code>expires</code> ni <code>max-age</code></strong>. Así es una
+    <strong>cookie de sesión</strong>: el navegador la guarda solo mientras está abierto.
+</p>
+<p>
+    En el ejercicio 2 la cookie de preferencias se crea con
+    <code>CrearCookie("preferencias", valor, null)</code>, y como la fecha es <code>null</code>
+    no se le pone caducidad.
+</p>
+<p>
+    <strong>Comprobación:</strong> pulsa el botón, cierra el navegador entero, vuelve a abrir esta
+    página y pulsa "Leer": la cookie ya no existe. La cookie del nombre (5 minutos) sí sigue si no han pasado los 5 minutos.
+</p>
+<p>
+    Ojo: si el navegador tiene activado "Continuar donde lo dejaste", Chrome restaura también las cookies de sesión.
+</p>
+
+<button id="crear">Crear cookie de sesión</button>
+<button id="leer">Leer</button>
+<p id="resultado"></p>
+
+<script type="module">
+    import { CrearCookie, LeerCookie } from "../T4_R5_ej04/cookies.js";
+
+    document.getElementById("crear").addEventListener("click", () => {
+        CrearCookie("sesion", "hola", null);
+        document.getElementById("resultado").textContent = "Cookie de sesión creada";
+    });
+
+    document.getElementById("leer").addEventListener("click", () => {
+        document.getElementById("resultado").textContent = "Valor: " + LeerCookie("sesion");
+    });
+</script>
+</body>
+</html>

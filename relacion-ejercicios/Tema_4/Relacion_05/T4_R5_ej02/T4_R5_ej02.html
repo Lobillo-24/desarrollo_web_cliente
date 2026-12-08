@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T4_R5_ej02</title>
+</head>
+<body>
+
+<h1 id="saludo"></h1>
+<p>Este es un párrafo de prueba para ver los cambios de color y de tamaño de letra.</p>
+<p>Las preferencias se guardan en una cookie de sesión (sin fecha de caducidad).</p>
+
+<label>Color de fondo <input type="color" id="colorFondo" value="#ffffff"></label>
+<label>Color de párrafo <input type="color" id="colorParrafo" value="#000000"></label>
+<label>Tamaño de letra
+    <select id="tamano">
+        <option value="14px">Pequeña</option>
+        <option value="16px" selected>Normal</option>
+        <option value="22px">Grande</option>
+    </select>
+</label>
+<button id="guardar">Guardar preferencias</button>
+<br><br>
+<a href="#" id="borrar">Borrar cookies</a>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading List</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<h1>Reading List</h1>
+
+<!-- Formulario para añadir libros -->
+<form id="formLibro">
+    <input type="text" id="titulo" placeholder="Título">
+    <input type="text" id="genero" placeholder="Género">
+    <input type="text" id="autor" placeholder="Autor">
+    <button type="submit" id="btnAnadir" disabled>Añadir libro</button>
+</form>
+<p id="errores"></p>
+
+<!-- Estado de la lista -->
+<div id="estado">
+    <p>Leídos: <span id="leidos">0</span> | Sin leer: <span id="noLeidos">0</span></p>
+    <p>Leyendo ahora: <span id="actual">-</span></p>
+    <p>Siguiente: <span id="siguiente">-</span></p>
+    <p>Último leído: <span id="ultimo">-</span></p>
+    <button id="btnTerminar">Terminar libro actual</button>
+</div>
+
+<h2>Todos los libros</h2>
+<ul id="listaLibros"></ul>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

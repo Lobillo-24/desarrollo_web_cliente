@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de la compra</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .comprado { text-decoration: line-through; color: #999; }
+        li button { margin-left: 10px; }
+    </style>
+</head>
+<body>
+
+<h1>Lista de la compra</h1>
+<form id="formProducto">
+    <input type="text" id="producto" placeholder="Producto">
+    <button type="submit">Añadir</button>
+</form>
+<ul id="lista"></ul>
+<p>Pendientes: <span id="pendientes">0</span></p>
+<button id="btnBorrarComprados">Borrar comprados</button>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "videojuegos": [
+    { "id": "1", "titulo": "The Legend of Zelda: Breath of the Wild", "plataforma": "Switch", "genero": "Aventura", "precio": 59.99 },
+    { "id": "2", "titulo": "Elden Ring", "plataforma": "PC", "genero": "RPG", "precio": 49.99 },
+    { "id": "3", "titulo": "Blasphemous", "plataforma": "PC", "genero": "Metroidvania", "precio": 24.99 }
+  ]
+}

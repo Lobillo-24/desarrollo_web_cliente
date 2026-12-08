@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Recetario DAW</h1>
+</header>
+
+<main>
+    <!-- Buscador, filtros y orden -->
+    <section id="controles">
+        <input type="text" id="buscador" placeholder="Buscar por nombre...">
+
+        <select id="filtroCategoria">
+            <option value="">Todas las categorías</option>
+        </select>
+
+        <select id="filtroDificultad">
+            <option value="">Todas las dificultades</option>
+            <option value="Fácil">Fácil</option>
+            <option value="Media">Media</option>
+            <option value="Difícil">Difícil</option>
+        </select>
+
+        <select id="orden">
+            <option value="">Sin ordenar</option>
+            <option value="nombre">Nombre (A-Z)</option>
+            <option value="tiempo">Tiempo total (menor a mayor)</option>
+            <option value="valoracion">Valoración (mayor a menor)</option>
+        </select>
+
+        <label><input type="checkbox" id="soloFavoritos"> Solo favoritos</label>
+
+        <button id="btnRestablecer">Restablecer filtros</button>
+    </section>
+
+    <p id="estado">Cargando recetas...</p>
+
+    <section id="recetas"></section>
+
+    <!-- Detalle de la receta (ventana modal) -->
+    <div id="modal" class="oculto">
+        <article id="detalle"></article>
+    </div>
+</main>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

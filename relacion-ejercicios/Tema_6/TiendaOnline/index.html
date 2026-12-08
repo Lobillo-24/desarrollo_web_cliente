@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Tienda Online</h1>
+    <nav id="menu" class="oculto">
+        <span id="usuarioActual"></span>
+        <button id="btnVerTienda">Tienda</button>
+        <button id="btnVerCarrito">🛒 Carrito (<span id="contadorCarrito">0</span>)</button>
+        <button id="btnLogout">Salir</button>
+    </nav>
+</header>
+
+<main>
+    <!-- VISTA LOGIN -->
+    <section id="vistaLogin" class="vista">
+        <h2>Iniciar sesión</h2>
+        <form id="formLogin">
+            <input type="text" id="loginUsuario" placeholder="Usuario" required>
+            <input type="password" id="loginPassword" placeholder="Contraseña" required>
+            <label id="preguntaLogin"></label>
+            <input type="number" id="respuestaLogin" placeholder="Resultado" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="errorLogin" class="error"></p>
+    </section>
+
+    <!-- VISTA TIENDA (listado) -->
+    <section id="vistaTienda" class="vista oculto">
+        <div id="controles">
+            <select id="filtroCategoria">
+                <option value="">Todas las categorías</option>
+            </select>
+            <select id="orden">
+                <option value="">Sin ordenar</option>
+                <option value="precioAsc">Precio: menor a mayor</option>
+                <option value="precioDesc">Precio: mayor a menor</option>
+                <option value="nombreAsc">Nombre: A-Z</option>
+                <option value="nombreDesc">Nombre: Z-A</option>
+            </select>
+        </div>
+        <p id="mensajeCarga"></p>
+        <div id="productos"></div>
+        <div id="paginacion">
+            <button id="btnAnterior">Anterior</button>
+            <span id="infoPagina"></span>
+            <button id="btnSiguiente">Siguiente</button>
+        </div>
+    </section>
+
+    <!-- VISTA DETALLE -->
+    <section id="vistaDetalle" class="vista oculto">
+        <button id="btnVolver">← Volver</button>
+        <div id="detalle"></div>
+    </section>
+
+    <!-- VISTA CARRITO -->
+    <section id="vistaCarrito" class="vista oculto">
+        <h2>Tu carrito</h2>
+        <div id="carrito"></div>
+        <p id="totalCarrito"></p>
+        <div id="zonaPedido">
+            <label id="preguntaPedido"></label>
+            <input type="number" id="respuestaPedido" placeholder="Resultado">
+            <button id="btnFinalizar">Finalizar pedido</button>
+            <button id="btnVaciar">Vaciar carrito</button>
+        </div>
+        <p id="mensajePedido"></p>
+    </section>
+</main>
+
+<div id="aviso" class="oculto"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

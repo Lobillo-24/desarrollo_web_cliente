@@ -1,0 +1,11 @@
+{
+  "name": "tienda-online",
+  "version": "1.0.0",
+  "description": "Proyecto Tienda Online (DWEC) - login con JSON Server y productos de fakestoreapi",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+header {
+    background-color: #1f3a5f;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+main {
+    padding: 20px;
+}
+
+.oculto {
+    display: none !important;
+}
+
+.error {
+    color: red;
+}
+
+#formLogin {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 300px;
+}
+
+#formLogin input,
+#formLogin button {
+    padding: 8px;
+}
+
+#controles {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#controles select {
+    padding: 6px;
+}
+
+#productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tarjeta img {
+    height: 140px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.tarjeta h3 {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.precio {
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#paginacion {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#detalle {
+    display: flex;
+    gap: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+#detalle img {
+    width: 250px;
+    object-fit: contain;
+}
+
+.lineaCarrito {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 8px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+}
+
+.lineaCarrito img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.lineaCarrito .nombre {
+    flex: 1;
+}
+
+#totalCarrito {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#aviso {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+}

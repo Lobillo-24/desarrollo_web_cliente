@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Videojuegos</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #aaa; padding: 6px 10px; }
+        th { background-color: #2c3e50; color: white; }
+        form input { padding: 5px; margin-right: 5px; }
+        #mensaje { font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h1>Videojuegos (CRUD con JSON Server)</h1>
+
+<form id="formJuego">
+    <input type="hidden" id="idJuego">
+    <input type="text" id="titulo" placeholder="Título" required>
+    <input type="text" id="plataforma" placeholder="Plataforma" required>
+    <input type="text" id="genero" placeholder="Género" required>
+    <input type="number" id="precio" placeholder="Precio" step="0.01" min="0" required>
+    <button type="submit" id="btnGuardar">Añadir</button>
+    <button type="button" id="btnCancelar">Cancelar</button>
+</form>
+
+<p id="mensaje"></p>
+
+<table>
+    <thead>
+        <tr><th>ID</th><th>Título</th><th>Plataforma</th><th>Género</th><th>Precio</th><th>Acciones</th></tr>
+    </thead>
+    <tbody id="tablaJuegos"></tbody>
+</table>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

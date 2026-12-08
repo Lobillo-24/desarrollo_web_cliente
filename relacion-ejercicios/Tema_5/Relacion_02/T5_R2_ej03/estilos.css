@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 2px;
+    margin-bottom: 15px;
+}
+
+.casilla {
+    width: 100px;
+    height: 100px;
+    background-size: 400px 400px;
+    cursor: pointer;
+}
+
+.hueco {
+    background: #ddd;
+    cursor: default;
+}
+
+#mensaje {
+    color: green;
+    font-weight: bold;
+}

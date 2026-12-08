@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fdf6ec;
+}
+
+header {
+    background-color: #c0392b;
+    color: white;
+    padding: 10px 20px;
+}
+
+main {
+    padding: 20px;
+}
+
+#controles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#controles input,
+#controles select,
+#controles button {
+    padding: 6px;
+}
+
+#recetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta h2 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: #eee;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-right: 5px;
+    font-size: 13px;
+}
+
+.favorito {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    float: right;
+}
+
+#modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#modal.oculto {
+    display: none;
+}
+
+#detalle {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+@media (max-width: 600px) {
+    #controles {
+        flex-direction: column;
+    }
+}

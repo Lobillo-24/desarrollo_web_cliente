@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parejas</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        #tablero { display: grid; grid-template-columns: repeat(4, 80px); gap: 8px; justify-content: center; }
+        .carta { width: 80px; height: 80px; background-color: #34495e; font-size: 40px; display: flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 8px; }
+        .visible { background-color: #ecf0f1; }
+        .encontrada { background-color: #a3e4a3; cursor: default; }
+    </style>
+</head>
+<body>
+
+<h1>Juego de parejas</h1>
+<p>Intentos: <span id="intentos">0</span> | Parejas: <span id="parejas">0</span> de 8</p>
+<div id="tablero"></div>
+<p id="mensaje"></p>
+<button id="btnNueva">Nueva partida</button>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
