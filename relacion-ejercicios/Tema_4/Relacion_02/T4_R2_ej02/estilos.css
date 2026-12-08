@@ -1,0 +1,24 @@
+/* Estilos ejercicio 2 - Tamaño de fuente y alineación */
+
+body {
+
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.botones {
+
+    margin-bottom: 20px;
+
+}
+
+button {
+
+    padding: 6px 12px;
+    margin-right: 5px;
+    cursor: pointer;
+
+}

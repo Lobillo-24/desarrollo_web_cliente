@@ -1,24 +1,37 @@
-function showNodosA() {
+// Añade una línea a la lista de resultados
+const mostrarDato = (texto) => {
+  const lista = document.getElementById("resultados");
+  const li = document.createElement("li");
+  li.textContent = texto;
+  lista.appendChild(li);
+};
+
+// Saca los datos de los enlaces usando solo el DOM
+const showNodosA = () => {
   // Recojo todos los <a> del html
-  
-  let TodosA = document.querySelectorAll("a");
+  const todosA = document.getElementsByTagName("a");
 
-  // Sacar el penultimo enlace del documento y mostrarlo por consola.
+  // Penúltimo enlace del documento
+  const penultimo = todosA[todosA.length - 2];
 
-  let Penultimo = TodosA[TodosA.length - 2];
+  // Cuento los enlaces que llevan a google mirando su href
+  let contadorGoogle = 0;
+  for (let i = 0; i < todosA.length; i++) {
+    const direccion = todosA[i].getAttribute("href");
+    if (direccion.includes("google.com")) {
+      contadorGoogle++;
+    }
+  }
 
-  // Numero de enlaces que llevan a google.com
+  // Enlaces del tercer párrafo
+  const parrafos = document.getElementsByTagName("p");
+  const enlacesTercero = parrafos[2].getElementsByTagName("a");
 
-  let EnlGoogle = document.querySelectorAll("a.google");
-
-  // Número de enlaces del tercer párrafo
-
-  // Número de enlaces
-  console.log("Numero de enlaces -> ", TodosA.length);
-
-  console.log("Dirección a la que enlaza el penúltimo enlace -> ", Penultimo);
-  console.log("Número de enlaces que llevan a google -> ", EnlGoogle);
-}
+  mostrarDato("Número de enlaces de la página: " + todosA.length);
+  mostrarDato("Dirección del penúltimo enlace: " + penultimo.getAttribute("href"));
+  mostrarDato("Número de enlaces a Google: " + contadorGoogle);
+  mostrarDato("Número de enlaces del tercer párrafo: " + enlacesTercero.length);
+};
 
 (function () {
   console.log("ejecutando script.js");

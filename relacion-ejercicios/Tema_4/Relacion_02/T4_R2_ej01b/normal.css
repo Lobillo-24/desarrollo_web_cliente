@@ -1,0 +1,29 @@
+/* Estilos ejercicio 1 b - Tema normal */
+
+body {
+
+    margin: 0;
+    padding: 10px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background-color: #ffffcc;
+    border-left: 40px solid #1fb5e0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+}
+
+#menu {
+
+    font-weight: bold;
+
+}
+
+#marco {
+
+    width: 400px;
+    padding: 4px;
+    border: 1px solid #000000;
+    background-color: #ffff00;
+
+}

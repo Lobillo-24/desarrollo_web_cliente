@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+
+.titulo-pagina {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.lista-articulos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.tarjeta img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.tarjeta-titulo {
+    font-size: 15px;
+    color: #333;
+}
+
+.tarjeta-categoria {
+    color: #777;
+    font-size: 13px;
+}
+
+.tarjeta-precio {
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 18px;
+}

@@ -1,0 +1,144 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+#buscador {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+#textoBusqueda {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#btnBuscar {
+  padding: 10px 20px;
+  background-color: #198754;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#btnBuscar:hover {
+  background-color: #146c43;
+}
+
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.producto {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 120px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.producto img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.producto h3 {
+  font-size: 16px;
+}
+
+.precio {
+  color: green;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: auto;
+}
+
+.boton-compra {
+  background-color: #198754;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.boton-compra:hover {
+  background-color: #146c43;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-carrito img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.item-carrito p {
+  font-size: 14px;
+  flex: 1;
+}
+
+.boton-unidades {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#Carrido h2 {
+  text-align: center;
+}
+
+.total-carrito {
+  text-align: right;
+  color: #198754;
+  font-size: 22px;
+}
+
+#Principal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 20px;
+  align-items: start;
+  padding: 20px;
+}
+
+#Carrido {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  box-sizing: border-box;
+  min-height: 200px;
+  width: 100%;
+
+  position: sticky;
+  top: 20px;
+}

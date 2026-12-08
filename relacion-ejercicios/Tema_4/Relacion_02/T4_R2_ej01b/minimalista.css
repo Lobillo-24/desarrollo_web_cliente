@@ -1,0 +1,17 @@
+/* Estilos ejercicio 1 b - Tema minimalista */
+
+body {
+
+    margin: 0;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+
+}
+
+#parrafoOculto {
+
+    display: none;
+
+}
